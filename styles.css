@@ -2162,3 +2162,67 @@ body {
         transition: none;
     }
 }
+
+/* --- SOBRE MÍ: PROYECTOS PERSONALES ---
+   Una lista corta en filas de tinta, como apuntes al pie de la hoja.
+   Muestra amplitud sin competir con el caso principal: sin tarjetas ni capturas. */
+
+.side-projects {
+    margin-top: 48px;
+    padding-top: 28px;
+    border-top: 1px solid var(--ink-rule);
+}
+
+.side-projects-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--font-heading);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.side-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 32px;
+}
+
+.side-item::before {
+    content: none;
+}
+
+.side-item {
+    list-style: none;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--ink-rule);
+}
+
+.side-name {
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 6px;
+}
+
+.side-desc {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.side-stack {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+@media (max-width: 900px) {
+    .side-list {
+        grid-template-columns: 1fr;
+    }
+}
