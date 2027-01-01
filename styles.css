@@ -2226,3 +2226,310 @@ body {
         grid-template-columns: 1fr;
     }
 }
+
+/* --- PROYECTOS: FICHAS DEL MISMO PESO ---
+   Cada proyecto es una ficha del cuaderno con su captura en un marco de ventana.
+   Las tres tienen el mismo tamaño: ninguna se lleva el protagonismo. La captura
+   se recorta a una proporción fija para que las fichas queden alineadas. */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+.project-sheet {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-main);
+    border: 1px solid var(--ink-rule);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+/* Marco de ventana */
+.shot {
+    border-bottom: 1px solid var(--ink-rule);
+}
+
+.shot-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--ink-rule);
+    background-color: var(--bg-card);
+}
+
+.shot-dots {
+    display: inline-flex;
+    gap: 5px;
+}
+
+.shot-dots i {
+    width: 8px;
+    height: 8px;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--text-muted);
+}
+
+.shot-url {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.78rem;
+    color: var(--text-muted);
+}
+
+.shot-view {
+    aspect-ratio: 16 / 10;
+    background-color: var(--bg-card);
+    overflow: hidden;
+}
+
+.shot-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.shot-pending {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image:
+        linear-gradient(var(--grid-line) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 24px 24px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* Miniaturas: cambian la captura del marco */
+.shot-thumbs {
+    display: flex;
+    gap: 8px;
+    padding: 10px 12px;
+    background-color: var(--bg-card);
+    border-top: 1px solid var(--ink-rule);
+    overflow-x: auto;
+}
+
+.shot-thumbs[hidden] {
+    display: none;
+}
+
+.shot-thumb {
+    flex: 0 0 auto;
+    padding: 0;
+    border: 1px solid var(--ink-rule);
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-main);
+    opacity: 0.7;
+    transition: opacity var(--transition-fast), border-color var(--transition-fast);
+}
+
+.shot-thumb img {
+    display: block;
+    width: 64px;
+    height: 40px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: var(--radius-sm);
+}
+
+.shot-thumb:hover {
+    opacity: 1;
+}
+
+.shot-thumb[aria-pressed="true"] {
+    opacity: 1;
+    border-color: var(--accent-emerald);
+    box-shadow: 0 0 0 2px var(--highlight);
+}
+
+/* Cuerpo de la ficha */
+.project-body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 22px 22px 24px;
+}
+
+.project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px 12px;
+    font-size: 0.82rem;
+}
+
+.project-num {
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.project-state {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--text-secondary);
+}
+
+.project-state::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: var(--radius-full);
+    border: 1px solid var(--text-secondary);
+}
+
+.project-state.is-live::before {
+    border-color: var(--accent-emerald);
+    background-color: var(--accent-emerald);
+}
+
+.project-title {
+    font-family: var(--font-heading);
+    font-size: 1.55rem;
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--text-primary);
+}
+
+.project-desc {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.project-points {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.project-points li {
+    position: relative;
+    padding-left: 18px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-primary);
+}
+
+.project-points li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.62em;
+    width: 8px;
+    height: 2px;
+    background-color: var(--accent-emerald);
+}
+
+.project-sheet .tech-stack-list {
+    margin: 0;
+}
+
+/* "Cómo lo hice": el detalle queda a un clic, sin alargar todas las fichas */
+.project-more {
+    border-top: 1px solid var(--ink-rule);
+    padding-top: 12px;
+}
+
+.project-more summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--text-primary);
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 32px;
+}
+
+.project-more summary::-webkit-details-marker {
+    display: none;
+}
+
+.project-more summary::before {
+    content: "+";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    border: 1px solid var(--ink-rule);
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    line-height: 1;
+}
+
+.project-more[open] summary::before {
+    content: "−";
+}
+
+.project-more dl {
+    display: grid;
+    gap: 4px;
+    margin-top: 10px;
+}
+
+.project-more dt {
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--text-primary);
+    margin-top: 8px;
+}
+
+.project-more dd {
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: var(--text-secondary);
+}
+
+/* Enlace de la ficha: el trazo de resaltador de las acciones */
+.project-link {
+    align-self: flex-start;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.project-link > span:first-child {
+    background-image: linear-gradient(var(--highlight), var(--highlight));
+    background-repeat: no-repeat;
+    background-position: 0 86%;
+    background-size: 100% 0.42em;
+    transition: background-size var(--transition-base);
+}
+
+.project-link:hover > span:first-child {
+    background-size: 100% 0.9em;
+}
+
+/* Sobre mí: con un solo proyecto personal la lista va en una columna */
+.side-list.is-single {
+    grid-template-columns: minmax(0, 720px);
+}
+
+@media (max-width: 1023px) {
+    .project-grid {
+        grid-template-columns: minmax(0, 640px);
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .shot-thumb,
+    .project-link > span:first-child {
+        transition: none;
+    }
+}
