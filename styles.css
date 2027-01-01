@@ -2296,18 +2296,6 @@ body {
     object-position: top center;
 }
 
-.shot-pending {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-image:
-        linear-gradient(var(--grid-line) 1px, transparent 1px),
-        linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
-    background-size: 24px 24px;
-    color: var(--text-muted);
-    font-size: 0.9rem;
-}
-
 /* Miniaturas: cambian la captura del marco */
 .shot-thumbs {
     display: flex;
