@@ -246,6 +246,28 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 
+    /* --- 4b. CAPTURAS DE LAS FICHAS: LAS MINIATURAS CAMBIAN EL MARCO --- */
+    // Sin JavaScript se ve la primera captura; las miniaturas solo aparecen si pueden funcionar.
+    document.querySelectorAll('[data-shots]').forEach((shot) => {
+        const img = shot.querySelector('.shot-img');
+        const thumbsGroup = shot.querySelector('.shot-thumbs');
+        if (!img || !thumbsGroup) return;
+        const thumbs = thumbsGroup.querySelectorAll('.shot-thumb');
+        thumbsGroup.hidden = false;
+
+        thumbs.forEach((thumb) => {
+            thumb.addEventListener('click', () => {
+                img.srcset = thumb.dataset.srcset;
+                img.src = thumb.dataset.src;
+                img.width = Number(thumb.dataset.w);
+                img.height = Number(thumb.dataset.h);
+                img.alt = thumb.dataset.alt;
+                thumbs.forEach((t) => t.setAttribute('aria-pressed', String(t === thumb)));
+            });
+        });
+    });
+
+
     /* --- 5. RESALTADO AUTOMÁTICO DE SECCIÓN ACTIVA EN NAVBAR (SPY) --- */
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-link');
