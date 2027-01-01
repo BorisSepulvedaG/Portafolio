@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Desarrollador frontend junior e ingeniero en Informática. Trabajo con React, TypeScript, Vite y Tailwind. Proyecto principal: Mi Menú Digital.">
+    <meta name="description" content="Desarrollador frontend junior e ingeniero en Informática. Trabajo con React, TypeScript, Vite y Tailwind. Proyectos: Mi Menú Digital, GOSH Fighterz y GOSH Cards.">
     <meta name="author" content="Boris Sepúlveda">
     <meta name="keywords" content="Boris Sepulveda, BrUwUleeh, Vertice Software, Desarrollador Frontend Junior, Frontend, React, Vite, Tailwind, JavaScript, Ingeniero en Informática, Chile">
     <meta name="robots" content="index, follow">
@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://bruwuleeh.com/">
     <meta property="og:title" content="Boris Sepúlveda · Desarrollador Frontend Junior">
-    <meta property="og:description" content="Desarrollador frontend junior e ingeniero en Informática. Trabajo con React, TypeScript, Vite y Tailwind. Proyecto principal: Mi Menú Digital.">
+    <meta property="og:description" content="Desarrollador frontend junior e ingeniero en Informática. Trabajo con React, TypeScript, Vite y Tailwind. Proyectos: Mi Menú Digital, GOSH Fighterz y GOSH Cards.">
     <meta property="og:locale" content="es_CL">
 
     <title>Boris Sepúlveda · Desarrollador Frontend Junior</title>
@@ -26,10 +26,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..700&family=Bricolage+Grotesque:opsz,wght@12..96,600..700&family=JetBrains+Mono:wght@400;600;700&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 
     <!-- Tema antes del primer pintado (evita parpadeo en tema claro) -->
-    <script src="theme-init.js?v=2.4.0"></script>
+    <script src="theme-init.js?v=2.5.0"></script>
 
     <!-- Hoja de estilos principal -->
-    <link rel="stylesheet" href="styles.css?v=2.4.0">
+    <link rel="stylesheet" href="styles.css?v=2.5.0">
 
     <!-- Datos estructurados JSON-LD (SEO) -->
     <script type="application/ld+json">
@@ -95,7 +95,7 @@
 
                 <div class="nav-right">
                     <ul id="nav-menu" class="nav-menu">
-                        <li><a href="#proyectos" class="nav-link">Proyecto</a></li>
+                        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
                         <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
                         <li><a href="#contacto" class="nav-link">Contacto</a></li>
                     </ul>
@@ -156,7 +156,7 @@
 
                 <div class="hero-actions">
                     <a href="#proyectos" class="btn btn-primary" id="btn-hero-projects">
-                        <span>Ver el proyecto</span>
+                        <span>Ver los proyectos</span>
                         <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
                             <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
                         </svg>
@@ -179,106 +179,136 @@
             </div>
         </section>
 
-        <!-- SECCIÓN PROYECTO: MI MENÚ DIGITAL -->
+        <!-- SECCIÓN PROYECTOS: FICHAS DEL MISMO PESO -->
         <section id="proyectos" class="section-container" aria-labelledby="proyectos-heading">
             <div class="container">
-                <div class="sheet-head"><span class="sheet-cell"><span class="sheet-key">Hoja</span> 2 de 5</span><span class="sheet-cell sheet-cell-wide"><span class="sheet-key">Proyecto</span> Mi Menú Digital</span><span class="sheet-cell"><span class="sheet-key">Estado</span> En producción · v1.16.0</span><span class="sheet-cell"><span class="sheet-key">Por</span> B. Sepúlveda</span></div>
+                <div class="sheet-head"><span class="sheet-cell"><span class="sheet-key">Hoja</span> 2 de 5</span><span class="sheet-cell sheet-cell-wide"><span class="sheet-key">Proyecto</span> Proyectos</span><span class="sheet-cell"><span class="sheet-key">Fichas</span> 3</span><span class="sheet-cell"><span class="sheet-key">Por</span> B. Sepúlveda</span></div>
 
                 <div class="section-header">
-                    <h2 id="proyectos-heading" class="section-title"><span class="title-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-qr"/></svg></span>Mi Menú Digital</h2>
+                    <h2 id="proyectos-heading" class="section-title"><span class="title-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg></span>Proyectos</h2>
                     <p class="section-subtitle">
-                        Carta digital con QR para carros de comida rápida y locales gastronómicos. Reemplaza el menú en PDF o en imagen:
-                        el local cambia precios y productos desde un panel, y el cliente siempre ve la versión vigente.
+                        Una aplicación web en producción y dos juegos con multijugador en red. Los hice solo, de la idea al despliegue.
                     </p>
                 </div>
 
-                <article class="case-card" aria-label="Caso: Mi Menú Digital">
-                    <!-- Demo pública de solo lectura de Mi Menú Digital (ADR-003), en el dominio de producción -->
-                    <a href="https://www.mi-menu-digital.online/menu/demo" target="_blank" rel="noopener noreferrer" class="case-answer">
-                        <span class="case-answer-label">Resultado</span>
-                        <span class="case-answer-action">Probar la demo</span>
-                        <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
-                            <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/>
-                        </svg>
-                        <span class="visually-hidden">(se abre en una pestaña nueva)</span>
-                    </a>
-
-                    <!-- Capturas de la demo (datos ficticios); el panel va recortado sin datos de la cuenta -->
-                    <div class="case-gallery">
-                        <figure class="case-figure">
-                            <img src="assets/mi-menu-digital/carta-publica-1200.webp"
-                                 srcset="assets/mi-menu-digital/carta-publica-720.webp 720w, assets/mi-menu-digital/carta-publica-1200.webp 1135w"
-                                 sizes="(max-width: 768px) 100vw, 50vw"
-                                 width="1135" height="910" alt="Carta pública de la demo de Mi Menú Digital: portada del local, buscador, categorías y promociones con foto y precio" loading="lazy" decoding="async">
-                            <figcaption><span class="fig-num">Fig. 1</span> La carta que ve el cliente al escanear el QR.</figcaption>
-                        </figure>
-                        <figure class="case-figure">
-                            <img src="assets/mi-menu-digital/pedido-whatsapp-1200.webp"
-                                 srcset="assets/mi-menu-digital/pedido-whatsapp-720.webp 720w, assets/mi-menu-digital/pedido-whatsapp-1200.webp 790w"
-                                 sizes="(max-width: 768px) 100vw, 50vw"
-                                 width="790" height="670" alt="Pedido de la demo listo para enviarse al local por WhatsApp, con su estado y el total a pagar" loading="lazy" decoding="async">
-                            <figcaption><span class="fig-num">Fig. 2</span> El pedido se confirma y se envía al local por WhatsApp.</figcaption>
-                        </figure>
-                        <figure class="case-figure">
-                            <img src="assets/mi-menu-digital/panel-catalogo-1200.webp"
-                                 srcset="assets/mi-menu-digital/panel-catalogo-720.webp 720w, assets/mi-menu-digital/panel-catalogo-1200.webp 1200w"
-                                 sizes="(max-width: 768px) 100vw, 50vw"
-                                 width="1200" height="549" alt="Panel del local: catálogo de productos con categoría, precio e interruptor de disponibilidad" loading="lazy" decoding="async">
-                            <figcaption><span class="fig-num">Fig. 3</span> Panel del local: catálogo con disponibilidad por producto.</figcaption>
-                        </figure>
-                        <figure class="case-figure">
-                            <img src="assets/mi-menu-digital/panel-personalizacion-1200.webp"
-                                 srcset="assets/mi-menu-digital/panel-personalizacion-720.webp 720w, assets/mi-menu-digital/panel-personalizacion-1200.webp 1200w"
-                                 sizes="(max-width: 768px) 100vw, 50vw"
-                                 width="1200" height="549" alt="Panel del local: temas de color de la carta con vista previa en el celular" loading="lazy" decoding="async">
-                            <figcaption><span class="fig-num">Fig. 4</span> Panel del local: temas de la carta con vista previa en el celular.</figcaption>
-                        </figure>
-                    </div>
-
-                    <dl class="case-details">
-                        <div class="case-item">
-                            <dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-alert"/></svg>El problema</dt>
-                            <dd>
-                                Muchos carros de comida rápida publican su menú como PDF o imagen. Cada cambio de precio obliga a generar otra imagen,
-                                y las versiones viejas confunden al cliente. Con un menú dinámico el precio se cambia una sola vez y los productos sin stock se quitan al momento.
-                            </dd>
+                <div class="project-grid">
+                    <article class="project-sheet" aria-labelledby="p-mimenu">
+                        <div class="shot" data-shots>
+                            <div class="shot-bar" aria-hidden="true"><span class="shot-dots"><i></i><i></i><i></i></span><span class="shot-url">mi-menu-digital.online/menu/demo</span></div>
+                            <div class="shot-view">
+                                <img class="shot-img" src="assets/mi-menu-digital/carta-publica-1200.webp" srcset="assets/mi-menu-digital/carta-publica-720.webp 720w, assets/mi-menu-digital/carta-publica-1200.webp 1135w" sizes="(max-width: 1023px) 100vw, 34vw" width="1135" height="910" alt="Carta pública de la demo: portada del local, buscador, categorías y promociones con foto y precio" loading="lazy" decoding="async">
+                            </div>
+                            <div class="shot-thumbs" role="group" aria-label="Capturas de Mi Menú Digital" hidden>
+                                <button type="button" class="shot-thumb" aria-pressed="true" data-src="assets/mi-menu-digital/carta-publica-1200.webp" data-srcset="assets/mi-menu-digital/carta-publica-720.webp 720w, assets/mi-menu-digital/carta-publica-1200.webp 1135w" data-w="1135" data-h="910" data-alt="Carta pública de la demo: portada del local, buscador, categorías y promociones con foto y precio"><img src="assets/mi-menu-digital/carta-publica-720.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Carta del cliente</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/mi-menu-digital/pedido-whatsapp-1200.webp" data-srcset="assets/mi-menu-digital/pedido-whatsapp-720.webp 720w, assets/mi-menu-digital/pedido-whatsapp-1200.webp 790w" data-w="790" data-h="670" data-alt="Pedido de la demo listo para enviarse al local por WhatsApp, con su estado y el total"><img src="assets/mi-menu-digital/pedido-whatsapp-720.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Pedido por WhatsApp</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/mi-menu-digital/panel-catalogo-1200.webp" data-srcset="assets/mi-menu-digital/panel-catalogo-720.webp 720w, assets/mi-menu-digital/panel-catalogo-1200.webp 1200w" data-w="1200" data-h="549" data-alt="Panel del local: catálogo de productos con categoría, precio e interruptor de disponibilidad"><img src="assets/mi-menu-digital/panel-catalogo-720.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Panel: catálogo</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/mi-menu-digital/panel-personalizacion-1200.webp" data-srcset="assets/mi-menu-digital/panel-personalizacion-720.webp 720w, assets/mi-menu-digital/panel-personalizacion-1200.webp 1200w" data-w="1200" data-h="549" data-alt="Panel del local: temas de color de la carta con vista previa en el celular"><img src="assets/mi-menu-digital/panel-personalizacion-720.webp" alt="" width="96" height="60" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Panel: temas</span></button>
+                            </div>
                         </div>
-                        <div class="case-item">
-                            <dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-wrench"/></svg>Qué hice yo</dt>
-                            <dd>
-                                Diseñé, dirigí y desplegué el proyecto completo, como único desarrollador,
-                                con un flujo propio de ramas y una auditoría de seguridad antes de cada integración.
-                            </dd>
+                        <div class="project-body">
+                            <p class="project-meta"><span class="project-num">Ficha 01 · Web</span><span class="project-state is-live">En producción · v1.16.0</span></p>
+                            <h3 id="p-mimenu" class="project-title">Mi Menú Digital</h3>
+                            <p class="project-desc">Carta digital con QR para carros de comida rápida y locales. El local cambia precios y productos desde un panel, y el cliente siempre ve la versión vigente.</p>
+                            <ul class="project-points">
+                                <li>Pedidos para retiro, delivery o mesa, con seguimiento y aviso por WhatsApp</li>
+                                <li>Panel en tiempo real, multi-local, con roles de dueño y personal</li>
+                                <li>Los descuentos se calculan en el servidor para que nadie los manipule desde el navegador</li>
+                            </ul>
+                            <ul class="tech-stack-list" aria-label="Tecnologías de Mi Menú Digital">
+                                <li>React 19</li><li>TypeScript</li><li>Tailwind CSS 4</li><li>Supabase</li><li>Cloudflare Pages</li>
+                            </ul>
+                            <details class="project-more">
+                                <summary>Cómo lo hice</summary>
+                                <dl>
+                                    <dt>El problema</dt>
+                                    <dd>Muchos carros publican su menú como PDF o imagen: cada cambio de precio obliga a hacer otra, y las versiones viejas confunden al cliente.</dd>
+                                    <dt>Qué hice yo</dt>
+                                    <dd>Diseñé, desarrollé y desplegué todo como único desarrollador, con un flujo propio de ramas y una revisión de seguridad antes de cada integración.</dd>
+                                    <dt>Una decisión técnica</dt>
+                                    <dd>El frontend es público y se puede manipular, así que el cliente solo envía qué pide; el servidor elige la promoción y devuelve el total oficial (ADR-006).</dd>
+                                </dl>
+                            </details>
+                            <a href="https://www.mi-menu-digital.online/menu/demo" target="_blank" rel="noopener noreferrer" class="project-link">
+                                <span>Probar la demo</span>
+                                <svg viewBox="0 0 20 20" fill="currentColor" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                                <span class="visually-hidden">(se abre en una pestaña nueva)</span>
+                            </a>
                         </div>
-                        <div class="case-item">
-                            <dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bulb"/></svg>Una decisión técnica</dt>
-                            <dd>
-                                Los descuentos se calculan en el servidor. El frontend es público y se puede manipular, así que el cliente solo envía
-                                qué productos pide; el servidor elige la promoción y devuelve el total oficial. Quedó documentada como ADR-006.
-                            </dd>
+                    </article>
+
+                    <article class="project-sheet" aria-labelledby="p-fighterz">
+                        <div class="shot" data-shots>
+                            <div class="shot-bar" aria-hidden="true"><span class="shot-dots"><i></i><i></i><i></i></span><span class="shot-url">GOSH Fighterz</span></div>
+                            <div class="shot-view">
+                                <img class="shot-img" src="assets/gosh-fighterz/golpe-1200.webp" srcset="assets/gosh-fighterz/golpe-720.webp 720w, assets/gosh-fighterz/golpe-1200.webp 1200w" sizes="(max-width: 1023px) 100vw, 34vw" width="1200" height="675" alt="Partida de GOSH Fighterz en un escenario nocturno con letreros de neón: un luchador golpea al otro y el marcador muestra 54 % y 90 % de daño" loading="lazy" decoding="async">
+                            </div>
+                            <div class="shot-thumbs" role="group" aria-label="Capturas de GOSH Fighterz" hidden>
+                                <button type="button" class="shot-thumb" aria-pressed="true" data-src="assets/gosh-fighterz/golpe-1200.webp" data-srcset="assets/gosh-fighterz/golpe-720.webp 720w, assets/gosh-fighterz/golpe-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Partida de GOSH Fighterz en un escenario nocturno con letreros de neón: un luchador golpea al otro y el marcador muestra 54 % y 90 % de daño"><img src="assets/gosh-fighterz/golpe-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Golpe en el escenario</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/gosh-fighterz/explosion-1200.webp" data-srcset="assets/gosh-fighterz/explosion-720.webp 720w, assets/gosh-fighterz/explosion-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Dos luchadores chocan con una explosión de luz frente a un letrero de ramen, con el daño de cada uno sobre 100 %"><img src="assets/gosh-fighterz/explosion-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Choque frente al ramen</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/gosh-fighterz/ko-1200.webp" data-srcset="assets/gosh-fighterz/ko-720.webp 720w, assets/gosh-fighterz/ko-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Pantalla de KO en GOSH Fighterz: el rival salió del escenario y aparece el texto ¡KO!"><img src="assets/gosh-fighterz/ko-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: KO</span></button>
+                            </div>
                         </div>
-                    </dl>
+                        <div class="project-body">
+                            <p class="project-meta"><span class="project-num">Ficha 02 · Juego</span><span class="project-state">Prototipo · v0.4.0</span></p>
+                            <h3 id="p-fighterz" class="project-title">GOSH Fighterz</h3>
+                            <p class="project-desc">Juego de pelea de plataformas en 2D: el daño sube en porcentaje y gana quien saca al rival del escenario. Se juega en red con amigos.</p>
+                            <ul class="project-points">
+                                <li>Un servidor autoritativo con conexión cifrada decide cada golpe, así nadie hace trampa desde su equipo</li>
+                                <li>El cliente predice el movimiento propio para que no se sienta el retraso de la red</li>
+                                <li>Ajusté el balance con torneos de 420 partidas entre bots</li>
+                            </ul>
+                            <ul class="tech-stack-list" aria-label="Tecnologías de GOSH Fighterz">
+                                <li>Godot 4</li><li>GDScript</li><li>Multijugador en red</li>
+                            </ul>
+                            <details class="project-more">
+                                <summary>Cómo lo hice</summary>
+                                <dl>
+                                    <dt>Lógica y dibujo separados</dt>
+                                    <dd>La pelea corre en 2D y una capa 3D solo lee su estado para dibujarla. Así la presentación puede cambiar sin tocar el combate.</dd>
+                                    <dt>Pruebas automáticas</dt>
+                                    <dd>Pruebas sin pantalla que miden la predicción del cliente con distintas latencias antes de cada integración.</dd>
+                                </dl>
+                            </details>
+                        </div>
+                    </article>
 
-                    <ul class="feature-bullets case-features has-icons" aria-label="Qué incluye">
-                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-qr"/></svg><span>Carta digital con QR y mesas</span></li>
-                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-bag"/></svg><span>Pedidos para retiro, delivery o mesa, con seguimiento y aviso por WhatsApp</span></li>
-                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-activity"/></svg><span>Panel en tiempo real para el local</span></li>
-                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"/></svg><span>Tres planes: Básico, Estándar y Pro (promociones 2x1 y 3x2, combos, destacados y dashboard)</span></li>
-                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg><span>Multi-local, roles de dueño y personal, y un modo demo de solo lectura</span></li>
-                        <li><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-user"/></svg><span>Registro de locales con aprobación, Mi cuenta, textos legales y botón de ayuda y soporte</span></li>
-                    </ul>
-
-                    <div class="case-footer">
-                        <ul class="tech-stack-list" aria-label="Tecnologías empleadas">
-                            <li>React 19</li>
-                            <li>TypeScript</li>
-                            <li>Vite 6</li>
-                            <li>Tailwind CSS 4</li>
-                            <li>Supabase (PostgreSQL + RLS)</li>
-                            <li>Cloudflare Pages</li>
-                        </ul>
-                    </div>
-                </article>
+                    <article class="project-sheet" aria-labelledby="p-cards">
+                        <div class="shot" data-shots>
+                            <div class="shot-bar" aria-hidden="true"><span class="shot-dots"><i></i><i></i><i></i></span><span class="shot-url">GOSH Cards</span></div>
+                            <div class="shot-view">
+                                <img class="shot-img" src="assets/gosh-cards/menu-1200.webp" srcset="assets/gosh-cards/menu-720.webp 720w, assets/gosh-cards/menu-1200.webp 1200w" sizes="(max-width: 1023px) 100vw, 34vw" width="1200" height="675" alt="Menú principal de GOSH Cards con el logo y seis criaturas voxel sobre un campo verde" loading="lazy" decoding="async">
+                            </div>
+                            <div class="shot-thumbs" role="group" aria-label="Capturas de GOSH Cards" hidden>
+                                <button type="button" class="shot-thumb" aria-pressed="true" data-src="assets/gosh-cards/menu-1200.webp" data-srcset="assets/gosh-cards/menu-720.webp 720w, assets/gosh-cards/menu-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Menú principal de GOSH Cards con el logo y seis criaturas voxel sobre un campo verde"><img src="assets/gosh-cards/menu-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Menú principal</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/gosh-cards/campo-1200.webp" data-srcset="assets/gosh-cards/campo-720.webp 720w, assets/gosh-cards/campo-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Acercamiento al campo nevado de GOSH Cards: tropas voxel junto a un muro de nieve y un cráter"><img src="assets/gosh-cards/campo-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Tropas en el campo</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/gosh-cards/tablero-1200.webp" data-srcset="assets/gosh-cards/tablero-720.webp 720w, assets/gosh-cards/tablero-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Tablero de GOSH Cards durante una partida, con la mano de cartas abajo y una ayuda que explica el efecto de un cráter"><img src="assets/gosh-cards/tablero-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Tablero en partida</span></button>
+                                <button type="button" class="shot-thumb" aria-pressed="false" data-src="assets/gosh-cards/cartas-1200.webp" data-srcset="assets/gosh-cards/cartas-720.webp 720w, assets/gosh-cards/cartas-1200.webp 1200w" data-w="1200" data-h="675" data-alt="Colección de cartas de GOSH Cards, cada una con su criatura voxel, costo y efecto"><img src="assets/gosh-cards/cartas-720.webp" alt="" width="96" height="54" loading="lazy" decoding="async"><span class="visually-hidden">Ver captura: Colección de cartas</span></button>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta"><span class="project-num">Ficha 03 · Juego</span><span class="project-state">Prototipo · v0.4.0</span></p>
+                            <h3 id="p-cards" class="project-title">GOSH Cards</h3>
+                            <p class="project-desc">Juego de cartas por turnos donde las criaturas son modelos voxel que pelean de verdad sobre un campo que se destruye.</p>
+                            <ul class="project-points">
+                                <li>Las reglas viven en un núcleo separado de la vista, que valida cada jugada</li>
+                                <li>En el modo online el servidor nunca envía la mano del rival</li>
+                                <li>Modelos, animaciones y efectos voxel generados por código</li>
+                            </ul>
+                            <ul class="tech-stack-list" aria-label="Tecnologías de GOSH Cards">
+                                <li>Godot 4</li><li>GDScript tipado</li><li>Multijugador en red</li>
+                            </ul>
+                            <details class="project-more">
+                                <summary>Cómo lo hice</summary>
+                                <dl>
+                                    <dt>La vista no decide</dt>
+                                    <dd>La interfaz solo manda acciones al estado del juego y anima lo que este devuelve. Por eso el mismo núcleo puede correr en el servidor.</dd>
+                                    <dt>Partidas reproducibles</dt>
+                                    <dd>El núcleo usa una semilla, así una partida se puede repetir igual para encontrar errores y balancear cartas.</dd>
+                                </dl>
+                            </details>
+                        </div>
+                    </article>
+                </div>
             </div>
         </section>
 
@@ -327,20 +357,10 @@
                     </dl>
                 </div>
 
-                <!-- Proyectos personales: amplitud fuera del frontend. Sin capturas de los personajes (se basan en personas reales). -->
+                <!-- Proyecto personal fuera de la web: muestra amplitud sin competir con las fichas. -->
                 <div class="side-projects">
-                    <h3 class="side-projects-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-gamepad"/></svg>Por mi cuenta también construyo</h3>
-                    <ul class="side-list">
-                        <li class="side-item">
-                            <p class="side-name">GOSH Fighterz</p>
-                            <p class="side-desc">Juego de pelea de plataformas en 2D con multijugador en red. Un servidor autoritativo con conexión cifrada decide cada golpe y el cliente predice el movimiento propio para que no se sienta el retraso. Ajusté el balance con torneos de 420 partidas entre bots.</p>
-                            <p class="side-stack">Godot 4 · GDScript</p>
-                        </li>
-                        <li class="side-item">
-                            <p class="side-name">GOSH Cards</p>
-                            <p class="side-desc">Juego de cartas por turnos con criaturas voxel que pelean sobre el tablero. Las reglas viven en un núcleo separado de la vista, que valida cada jugada y en el modo online nunca envía la mano del rival.</p>
-                            <p class="side-stack">Godot 4 · GDScript</p>
-                        </li>
+                    <h3 class="side-projects-title"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-gamepad"/></svg>Y fuera de la web</h3>
+                    <ul class="side-list is-single">
                         <li class="side-item">
                             <p class="side-name">Pedalera</p>
                             <p class="side-desc">Efectos de guitarra y voz escritos desde cero para grabar mis canciones en REAPER: un tablero de pedales con perfiles guardados y un limitador de seguridad en la salida.</p>
@@ -489,7 +509,7 @@
                 <div class="footer-links-group">
                     <span class="footer-col-title">Navegación</span>
                     <ul class="footer-links">
-                        <li><a href="#proyectos">Proyecto</a></li>
+                        <li><a href="#proyectos">Proyectos</a></li>
                         <li><a href="#sobre-mi">Sobre mí</a></li>
                         <li><a href="#contacto">Contacto</a></li>
                     </ul>
@@ -505,6 +525,6 @@
     </footer>
 
     <!-- Script de interactividad y comportamiento -->
-    <script src="main.js?v=2.4.0"></script>
+    <script src="main.js?v=2.5.0"></script>
 </body>
 </html>
